@@ -37,7 +37,7 @@ export default function App() {
             chess out.
           </h1>
           <p className="lede">
-            Hide text in legal chess games, and recover it from the moves alone. Everything runs in your browser.
+            Hide text in legal chess games, and recover it from the moves alone. Everything runs in your browser. Built by Aiden Joseph.
           </p>
         </div>
       </header>
